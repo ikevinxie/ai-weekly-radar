@@ -1,0 +1,162 @@
+[
+ {
+  "author": "Swyx",
+  "handle": "swyx",
+  "text": "ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past predicts future” charts are childish,  ignorant and you can do/deserve better \n\nhttps://t.co/coTMYoGoKo\n\ntalk to a finance guy for 2 seconds",
+  "url": "https://x.com/swyx/status/2127281826184265814",
+  "date": "2026-11-30",
+  "likes": 1
+ },
+ {
+  "author": "Swyx",
+  "handle": "swyx",
+  "text": "wild https://t.co/mEjHOajZVp",
+  "url": "https://x.com/swyx/status/2127263202841182681",
+  "date": "2026-11-30",
+  "likes": 2
+ },
+ {
+  "author": "Swyx",
+  "handle": "swyx",
+  "text": "tweeting this chart on thanksgiving week is wild. https://t.co/FNMlFX0EHm https://t.co/YXKLUHp5bG",
+  "url": "https://x.com/swyx/status/2127227032551792874",
+  "date": "2026-11-30",
+  "likes": 87
+ },
+ {
+  "author": "Peter Yang",
+  "handle": "petergyang",
+  "text": "I think the type of newsletter posts I want to read (vs get my agent to read) are really personal and vulnerable essays that create some emotional response in me.\n\nIf it's pure news/advice/tips, I rather get my agent to read it and then I can question the AI to get more details. \n\nI rarely write personal essays, but I notice that they tend to get the most email replies. Maybe I should do more.",
+  "url": "https://x.com/petergyang/status/2127235086038995064",
+  "date": "2026-11-30",
+  "likes": 15
+ },
+ {
+  "author": "Peter Yang",
+  "handle": "petergyang",
+  "text": "Great advice https://t.co/kJlswTfR3v",
+  "url": "https://x.com/petergyang/status/2127129272435548259",
+  "date": "2026-11-29",
+  "likes": 13
+ },
+ {
+  "author": "Peter Yang",
+  "handle": "petergyang",
+  "text": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren't called Trump accounts",
+  "url": "https://x.com/petergyang/status/2127103998767579172",
+  "date": "2026-11-29",
+  "likes": 375
+ },
+ {
+  "author": "Nan Yu",
+  "handle": "thenanyu",
+  "text": "Is the google banhammer problem mitigated by creating a dedicated Gmail act?",
+  "url": "https://x.com/thenanyu/status/2127097685966819830",
+  "date": "2026-11-29",
+  "likes": 20
+ },
+ {
+  "author": "Thariq",
+  "handle": "trq212",
+  "text": "videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb",
+  "url": "https://x.com/trq212/status/2127117052590891357",
+  "date": "2026-11-29",
+  "likes": 5851
+ },
+ {
+  "author": "Amjad Masad",
+  "handle": "amasad",
+  "text": "This is the one issue that censorship, cancellation, and AI/algorithmic manipulation remains acceptable. \n\nWoke 2.0: https://t.co/gmK7LacAbp",
+  "url": "https://x.com/amasad/status/2127190298052968806",
+  "date": "2026-11-29",
+  "likes": 449
+ },
+ {
+  "author": "Amjad Masad",
+  "handle": "amasad",
+  "text": "The Paradox of AI-Accelerated Science\n\nMy current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly hard for humans to discover (especially given how siloed academia is today).\n\nThere’s likely tons of valuable, undiscovered knowledge latent in our collective literature. AI could be a massive accelerant for science.\n\nBut searching a conceptual space is qualitatively different from expanding it—or questioning its basic premises.\n\nI haven’t seen much evidence that LLMs are particularly good at the latter. This is the kind of discovery that often looks like divine inspiration.\n\nThere’s a potentially deleterious effect on science, however. If machines get so good at combining existing ideas that they pick all the low-hanging fruit, it might become increasingly difficult for human scientists to compete. And in the process, our capacity for fundamental discovery might slowly atrophy.\n\nIt would be ironic if an unprecedented acceleration in scientific output ends up trapping civilization in a local optimum.",
+  "url": "https://x.com/amasad/status/2127126504438214988",
+  "date": "2026-11-29",
+  "likes": 846
+ },
+ {
+  "author": "Guillermo Rauch",
+  "handle": "rauchg",
+  "text": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.\n\nNot that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.\n\nIt’s clear now that the puzzle-solving, logic-labyrinth-navigating part of the human brain which once conferred a significant premium in science & engineering skill is now commoditizing.\n\nThe leverage is elsewhere now, it hasn’t ceased to exist. If I had to summarize the metric I’d be optimizing for now, it’s one’s ability to correctly allocate tokens (capital) and to successfully distribute the value they create. To scale intelligence.",
+  "url": "https://x.com/rauchg/status/2127185069630713936",
+  "date": "2026-11-29",
+  "likes": 1372
+ },
+ {
+  "author": "Guillermo Rauch",
+  "handle": "rauchg",
+  "text": "The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk00: https://t.co/SbppgWDg8y  https://t.co/HWL45yx8WB",
+  "url": "https://x.com/rauchg/status/2127116788391616847",
+  "date": "2026-11-29",
+  "likes": 972
+ },
+ {
+  "author": "Aaron Levie",
+  "handle": "levie",
+  "text": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way.\n\nIntegrations, upgrades, evals, context rot, human in the loop decisions, and so on all become challenges that need to be thoughtfully figured out almost every time for each use-case you have with AI. Some degree of this will be solved by the bitter lesson as AI models get better, but other parts are just endemic to non-deterministic systems.\n\nPlatforms will emerge for solving agent swarms and background agents in almost every domain of work. There will certainly be overlap architecturally between these systems, but there is a ton of domain depth and custom implementation required for each vertical. \n\nWhen it was just a basic chat system getting implemented, the change management was trivial. When it comes to reengineering a loan process or insurance claims, you have to figure out what should be agentic vs. deterministic, wiring up a variety of data platforms, evaling the models for each use-case, upgrading the system reliably as model improvements arrive, deciding the human-in-the-loop moments, and so on.\n\nThis is also why we’re going to see a ton of FDE work in the years ahead. The more complex the work is that agents can solve, the more implementation work and change management is required. Lots and lots of opportunity here even as the models get better.",
+  "url": "https://x.com/levie/status/2127123010494865813",
+  "date": "2026-11-29",
+  "likes": 435
+ },
+ {
+  "author": "Garry Tan",
+  "handle": "garrytan",
+  "text": "Hats off to the Gemini model training team to be sure\n\nNeon is special",
+  "url": "https://x.com/garrytan/status/2127259402340389114",
+  "date": "2026-11-30",
+  "likes": 62
+ },
+ {
+  "author": "Garry Tan",
+  "handle": "garrytan",
+  "text": "Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* https://t.co/8SrygnVCuY",
+  "url": "https://x.com/garrytan/status/2127257333114036375",
+  "date": "2026-11-30",
+  "likes": 422
+ },
+ {
+  "author": "Garry Tan",
+  "handle": "garrytan",
+  "text": "You can just find planets now\n\nThe era of the gentleman scientist is here\n\nhttps://t.co/4IH34YuEqV https://t.co/5iYYA9N8RP",
+  "url": "https://x.com/garrytan/status/2127035767616876652",
+  "date": "2026-11-29",
+  "likes": 374
+ },
+ {
+  "author": "Zara Zhang",
+  "handle": "zarazhangrui",
+  "text": "Curious: how many people want to make talking videos but have procrastinated forever because \n\n- you’re self-conscious about how you look on camera \n- you’re worried about not having a great environment/lighting to film in\n- you think it requires professional equipment that you don’t have",
+  "url": "https://x.com/zarazhangrui/status/2127090614806393265",
+  "date": "2026-11-29",
+  "likes": 274
+ },
+ {
+  "author": "Nikunj Kothari",
+  "handle": "nikunj",
+  "text": "Played with a LOT of products this past week.. but none wilder than this one. \n\nThis will be the next @reatools - will spark a million side projects 👏 https://t.co/wXiVdEPl9P",
+  "url": "https://x.com/nikunj/status/2127261837637148904",
+  "date": "2026-11-30",
+  "likes": 19
+ },
+ {
+  "author": "Nikunj Kothari",
+  "handle": "nikunj",
+  "text": "Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday, Dec 2nd at noon for our next event! \n\nFor this session, we'll be chatting about all money.. agent payments, commerce, company formation, taxes and more. \n\nSame format as always:\n> 60 minute sessions (IRL only) in SF\n> For the first 45 mins, I get to ask the guest spicy questions about their expertise\n> For the last 15 mins, they get to ask me anything they want to learn about venture\n> All off the record, chatham house rules\n> Open to 15 guests who listen in and can ask some of their own questions\n\nRegister here if you want to join, and subscribe to the Luma for future guests: https://t.co/OHfESFHkBh sew",
+  "url": "https://x.com/nikunj/status/2127051541094002935",
+  "date": "2026-11-29",
+  "likes": 36
+ },
+ {
+  "author": "Aditya Agarwal",
+  "handle": "adityaag",
+  "text": "The universe does not owe us anything. This root thought that the universe should be governed by simple laws/interactions is just human cope.\n\nI think the real beauty is in our ability to construct machines/tools/abstractions to actually understand something of such complexity",
+  "url": "https://x.com/adityaag/status/2127254094570029210",
+  "date": "2026-11-30",
+  "likes": 27
+ }
+]
