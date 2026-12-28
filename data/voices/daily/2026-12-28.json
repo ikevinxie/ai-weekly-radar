@@ -1,0 +1,122 @@
+[
+ {
+  "author": "Swyx",
+  "handle": "swyx",
+  "text": "HN's single box architecture is completely unchanged in the last 10 years, now handling 70M visits/day from humans and agents.\n\nCPU: Intel(R) Xeon(R) CPU E5-2637 v4 @ 3.50GHz (3500.07-MHz K8-class CPU)\n\nFreeBSD/SMP: 2 package(s) x 4 core(s) x 2 hardware threads\n \nMirrored SSDs for data, mirrored magnetic for logs (UFS)",
+  "url": "https://x.com/swyx/status/2137315027711643712",
+  "date": "2026-12-27",
+  "likes": 153
+ },
+ {
+  "author": "Swyx",
+  "handle": "swyx",
+  "text": "this is so nice!! https://t.co/xOftu66eck",
+  "url": "https://x.com/swyx/status/2137314285634339068",
+  "date": "2026-12-27",
+  "likes": 10
+ },
+ {
+  "author": "Swyx",
+  "handle": "swyx",
+  "text": "seeking 200m to buy a hotel\n\n(i have a very specific hotel in mind, want to start high end) https://t.co/te6co46mQa https://t.co/V1n2CgJvdm",
+  "url": "https://x.com/swyx/status/2137264037499129965",
+  "date": "2026-12-27",
+  "likes": 166
+ },
+ {
+  "author": "Thibault Sottiaux",
+  "handle": "thsottiaux",
+  "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+  "url": "https://x.com/thsottiaux/status/2137338978378641753",
+  "date": "2026-12-28",
+  "likes": 22716
+ },
+ {
+  "author": "Peter Yang",
+  "handle": "petergyang",
+  "text": "Building a Japan (Kyoto!) level while in Japan https://t.co/aoNoZQiWj2",
+  "url": "https://x.com/petergyang/status/2137414598060114172",
+  "date": "2026-12-28",
+  "likes": 24
+ },
+ {
+  "author": "Peter Yang",
+  "handle": "petergyang",
+  "text": "Claude Projects is great for coding apps and games because it lets you work on multiple features at once. \n\nI’m not sure I like it for knowledge work though as I often want to go deep on an individual thread there.",
+  "url": "https://x.com/petergyang/status/2137393998381953215",
+  "date": "2026-12-28",
+  "likes": 81
+ },
+ {
+  "author": "Peter Yang",
+  "handle": "petergyang",
+  "text": "Nothing makes me roll my eyes more than seeing all the gamers on Reddit say AI can't create anything good. How much of a luddite do you have to be to be so in denial.",
+  "url": "https://x.com/petergyang/status/2137339572547883505",
+  "date": "2026-12-28",
+  "likes": 172
+ },
+ {
+  "author": "Amjad Masad",
+  "handle": "amasad",
+  "text": "Bro created a virtual H1-B body shop 😭 https://t.co/wKGpjnOzTQ",
+  "url": "https://x.com/amasad/status/2137255081410220336",
+  "date": "2026-12-27",
+  "likes": 1653
+ },
+ {
+  "author": "Guillermo Rauch",
+  "handle": "rauchg",
+  "text": "Vercel’s 2027 product lineup is mouth-watering. Some things you’ve been longing for, some that will surprise you. Let’s ship ▲",
+  "url": "https://x.com/rauchg/status/2137429404385182045",
+  "date": "2026-12-28",
+  "likes": 107
+ },
+ {
+  "author": "Guillermo Rauch",
+  "handle": "rauchg",
+  "text": "Mountain Dew solved P vs NP. This must be the zk-SNARK of their Lean proof https://t.co/fTE6mCveTX",
+  "url": "https://x.com/rauchg/status/2137359316642562251",
+  "date": "2026-12-28",
+  "likes": 689
+ },
+ {
+  "author": "Aaron Levie",
+  "handle": "levie",
+  "text": "The agent bitter lesson is a very real thing. The half-life on the scaffolding you build to make your agents effective is nothing like anything we’ve seen in tech before. \n\nYour agent architecture is probably changing in very fundamental ways every 3-6 months because the latest capabilities of models obliterate the need for many of the crutches you put in place to make agents effective. \n\n2 years ago you spent most of your time constraining agents to do precisely what you wanted, successfully. But based on model progress today, right now the exact opposite is generally the goal. Dramatically expanding what an agent can do safely generally is the new project for most agent teams.\n\nThe best solution is to have a highly flexible architecture and absolutely no sentimentality around prior design choices. You need to drop things you’ve spent quarters or years building the second a model makes them unnecessary. Keeping them around will almost always hinder the performance of your agents.",
+  "url": "https://x.com/levie/status/2137398295471509893",
+  "date": "2026-12-28",
+  "likes": 337
+ },
+ {
+  "author": "Zara Zhang",
+  "handle": "zarazhangrui",
+  "text": "https://t.co/mW6XdffqHk",
+  "url": "https://x.com/zarazhangrui/status/2137427358621786331",
+  "date": "2026-12-28",
+  "likes": 25
+ },
+ {
+  "author": "Zara Zhang",
+  "handle": "zarazhangrui",
+  "text": "Museで作った、かわいくて便利なダッシュボードを紹介する動画を日本語で撮りました @zarazhangjp https://t.co/CAZZcLCi78",
+  "url": "https://x.com/zarazhangrui/status/2137347308090184089",
+  "date": "2026-12-28",
+  "likes": 24
+ },
+ {
+  "author": "Zara Zhang",
+  "handle": "zarazhangrui",
+  "text": "If you’re working on updating your portfolio over the holidays, here’s a complete walkthrough of how I did mine… (https://t.co/8UwBYBxLHn) https://t.co/rgsna7WnkV",
+  "url": "https://x.com/zarazhangrui/status/2137260966073315378",
+  "date": "2026-12-27",
+  "likes": 80
+ },
+ {
+  "author": "Dan Shipper",
+  "handle": "danshipper",
+  "text": "as a 90s kid this is how the actors in the new Harry Potter look to me https://t.co/sEkB7pNv5Y",
+  "url": "https://x.com/danshipper/status/2137112234497323150",
+  "date": "2026-12-27",
+  "likes": 61
+ }
+]
